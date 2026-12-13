@@ -1,0 +1,78 @@
+name: Bug report
+description: Something is not working as expected
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time to report a bug. Fill in as much as you can — the more detail, the faster we can fix it.
+
+  - type: dropdown
+    id: agent
+    attributes:
+      label: Which agent / integration?
+      multiple: true
+      options:
+        - Claude Code
+        - Codex
+        - Antigravity
+        - Playwright (Python SDK)
+        - Other MCP client
+        - CLI only (view / export / list)
+    validations:
+      required: true
+
+  - type: input
+    id: version
+    attributes:
+      label: AgentRecordz version
+      description: Run `agentrecordz --version` or `npx agentrecordz --version`
+      placeholder: "0.1.0"
+    validations:
+      required: true
+
+  - type: input
+    id: python
+    attributes:
+      label: Python version
+      description: Run `python --version`
+      placeholder: "3.11.9"
+
+  - type: input
+    id: os
+    attributes:
+      label: OS
+      placeholder: "macOS 15, Windows 11, Ubuntu 24.04"
+    validations:
+      required: true
+
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: What did you do, what did you expect, what did you get instead?
+    validations:
+      required: true
+
+  - type: textarea
+    id: repro
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Run `agentrecordz setup claude-code`
+        2. Ask Claude to open example.com
+        3. ...
+    validations:
+      required: true
+
+  - type: textarea
+    id: doctor
+    attributes:
+      label: Output of `agentrecordz doctor`
+      render: text
+
+  - type: textarea
+    id: logs
+    attributes:
+      label: Error output / logs
+      render: text

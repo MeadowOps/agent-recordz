@@ -1,0 +1,55 @@
+# .gitignore — AgentRecordz monorepo
+
+# ── Python ──
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+dist/
+build/
+*.egg
+.eggs/
+.venv/
+venv/
+env/
+.env
+*.env
+
+# ── AgentRecordz recordings (local bundles) ──
+.agentrecordz/
+
+# ── Node / Next.js ──
+node_modules/
+.next/
+.vercel/
+out/
+*.tsbuildinfo
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# ── OS ──
+.DS_Store
+._*
+Thumbs.db
+desktop.ini
+
+# ── IDEs ──
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ── Testing ──
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+htmlcov/
+.coverage
+coverage.xml
+
+# ── Build artifacts ──
+*.zip
+*.whl
+*.tar.gz

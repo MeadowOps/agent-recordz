@@ -1,0 +1,5 @@
+[mcp_servers.agentrecordz]
+command = "python"
+args = ["-m", "agentrecordz.mcp_server"]
+startup_timeout_sec = 30
+tool_timeout_sec = 120

@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "agentrecordz": {
+      "command": "python",
+      "args": ["-m", "agentrecordz.mcp_server"]
+    }
+  }
+}

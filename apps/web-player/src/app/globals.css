@@ -1,0 +1,85 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ── AgentRecordz global overrides ── */
+:root {
+  --al-bg:         #0f0f13;
+  --al-surface:    #1a1a24;
+  --al-border:     #2a2a3a;
+  --al-accent:     #7c6df0;
+  --al-accent-dim: #4a3fa0;
+  --al-text:       #e8e8f0;
+  --al-muted:      #888898;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html, body {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+/* Thin scrollbar for the thought timeline */
+.al-scroll::-webkit-scrollbar {
+  width: 4px;
+}
+.al-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+.al-scroll::-webkit-scrollbar-thumb {
+  background: var(--al-border);
+  border-radius: 2px;
+}
+.al-scroll::-webkit-scrollbar-thumb:hover {
+  background: var(--al-accent-dim);
+}
+
+/* Scrubber / range input */
+input[type="range"] {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 4px;
+  border-radius: 2px;
+  background: var(--al-border);
+  outline: none;
+  cursor: pointer;
+}
+input[type="range"]::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: var(--al-accent);
+  cursor: pointer;
+  box-shadow: 0 0 0 3px rgba(124, 109, 240, 0.3);
+  transition: box-shadow 0.15s;
+}
+input[type="range"]::-webkit-slider-thumb:hover {
+  box-shadow: 0 0 0 5px rgba(124, 109, 240, 0.4);
+}
+
+/* Code / JSON blocks */
+pre {
+  font-family: "JetBrains Mono", "Fira Code", Consolas, monospace;
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+/* Smooth step highlight transitions */
+.step-item {
+  transition: background 0.12s, border-color 0.12s;
+}
+
+/* Animate cursor ring */
+.cursor-ring {
+  animation: cursorPulse 1.2s ease-out infinite;
+}
+@keyframes cursorPulse {
+  0%   { transform: translate(-50%, -50%) scale(1);   opacity: 1; }
+  70%  { transform: translate(-50%, -50%) scale(1.8); opacity: 0.3; }
+  100% { transform: translate(-50%, -50%) scale(2.2); opacity: 0; }
+}

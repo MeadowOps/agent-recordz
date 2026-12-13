@@ -1,0 +1,32 @@
+{
+  "name": "agentrecordz",
+  "version": "0.1.0",
+  "description": "Record AI agent browser sessions and replay them step by step. Works with Claude Code, Codex, Antigravity and Playwright.",
+  "license": "Apache-2.0",
+  "bin": {
+    "agentrecordz": "bin/agentrecordz.js"
+  },
+  "files": [
+    "bin/",
+    "packages/sdk-python/agentrecordz/",
+    "packages/sdk-python/pyproject.toml",
+    "packages/sdk-python/README.md",
+    "packages/sdk-python/LICENSE",
+    "LICENSE",
+    "README.md",
+    "!**/__pycache__"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "ai-agents",
+    "playwright",
+    "mcp",
+    "claude-code",
+    "codex",
+    "antigravity",
+    "recording",
+    "replay"
+  ]
+}
